@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.3
+- The Flur tiles show the colours as the lamp emits them (WLED gamma correction).
+
 ## 0.5.2
 - New room Flur with eight still gradient scenes for the WLED floor lamp.
 
