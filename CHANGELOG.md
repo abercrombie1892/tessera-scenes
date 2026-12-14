@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.2
+- New room Flur with eight still gradient scenes for the WLED floor lamp.
+
 ## 0.5.1
 - New room Badezimmer with its fifteen Hue scenes and their colours.
 

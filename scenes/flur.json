@@ -1,0 +1,36 @@
+{
+ "items": [
+  {
+   "value": "scene.flur_signe_sonnenuntergang",
+   "label": "Sonnenuntergang"
+  },
+  {
+   "value": "scene.flur_signe_ozean",
+   "label": "Ozean"
+  },
+  {
+   "value": "scene.flur_signe_nordlicht",
+   "label": "Nordlicht"
+  },
+  {
+   "value": "scene.flur_signe_glut",
+   "label": "Glut"
+  },
+  {
+   "value": "scene.flur_signe_lavendel",
+   "label": "Lavendel"
+  },
+  {
+   "value": "scene.flur_signe_wald",
+   "label": "Wald"
+  },
+  {
+   "value": "scene.flur_signe_pfirsich",
+   "label": "Pfirsich"
+  },
+  {
+   "value": "scene.flur_signe_eisblau",
+   "label": "Eisblau"
+  }
+ ]
+}
